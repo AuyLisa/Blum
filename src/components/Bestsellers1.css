@@ -1,0 +1,64 @@
+.bestseller__card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.bestseller__picture {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.bestsellerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bestsellerInfo__name {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+  color: #1a1a1a;
+}
+
+.bestsellerInfo__id {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+}
+
+.bestsellerInfo__composition {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+  text-align: left;
+  margin-left: 5px;
+}
+
+.bestsellerInfo__price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 4px 0 0;
+}
+
+.bestsellerInfo__description {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+  text-align: left;
+  margin-left: 5px;
+}

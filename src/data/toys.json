@@ -1,0 +1,145 @@
+[
+  {
+    "id": "801",
+    "name": "Мишка в кофте",
+    "price": 1720,
+    "image": "images/gifts/toys/toy1.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "802",
+    "name": "Игрушка мягкая Зайка-морковка",
+    "price": 2380,
+    "image": "images/gifts/toys/toy2.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "803",
+    "name": "Игрушка мягкая Козочка",
+    "price": 1680,
+    "image": "images/gifts/toys/toy3.jpg",
+    "description": "",
+    "inStock": false
+  },
+
+  {
+    "id": "804",
+    "name": "Игрушка мягкая Цыпленок в скорлупе",
+    "price": 2480,
+    "image": "images/gifts/toys/toy4.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "805",
+    "name": "Игрушка мягкая Пингвин в оранжевой шапке",
+    "price": 1680,
+    "image": "images/gifts/toys/toy5.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "806",
+    "name": "Мишка голубой",
+    "price": 2299,
+    "image": "images/gifts/toys/toy6.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "807",
+    "name": "Мишка с зеленым шарфиком",
+    "price": 899,
+    "image": "images/gifts/toys/toy7.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "808",
+    "name": "Брелок розовый мишка",
+    "price": 499,
+    "image": "images/gifts/toys/toy8.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "809",
+    "name": "Игрушка мягкая Ленивец с магнитами на лапках",
+    "price": 3199,
+    "image": "images/gifts/toys/toy9.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "810",
+    "name": "Игрушка мягкая Овечка в шляпе",
+    "price": 2199,
+    "image": "images/gifts/toys/toy10.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "811",
+    "name": "Мишка розовый",
+    "price": 2729,
+    "image": "images/gifts/toys/toy11.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "812",
+    "name": "Игрушка мягкая Цыпленок",
+    "price": 1180,
+    "image": "images/gifts/toys/toy12.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "813",
+    "name": "Пасхальный кролик кремовый",
+    "price": 4380,
+    "image": "images/gifts/toys/toy13.jpg",
+    "description": "",
+    "inStock": false
+  },
+
+  {
+    "id": "814",
+    "name": "Мишка мятный",
+    "price": 1729,
+    "image": "images/gifts/toys/toy14.jpg",
+    "description": "",
+    "inStock": false
+  },
+
+  {
+    "id": "815",
+    "name": "Игрушка мягкая Пингвин в красной шапке",
+    "price": 2190,
+    "image": "images/gifts/toys/toy15.jpg",
+    "description": "",
+    "inStock": true
+  },
+
+  {
+    "id": "816",
+    "name": "Большой коричневый медведь 140 см",
+    "price": 6499,
+    "image": "images/gifts/toys/toy16.jpg",
+    "description": "",
+    "inStock": true
+  }
+]
